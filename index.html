@@ -34,14 +34,21 @@
     <section id="home" class="hero">
         <div class="hero-background">
             <img src="06.png" alt="Conectando Ideias" class="hero-image">
+            <div class="hero-overlay"></div>
         </div>
         <div class="hero-content">
             <div class="hero-text">
-                <h1 class="hero-title">Conectando Ideias, Construindo o Sucesso.</h1>
-                <p class="hero-subtitle">Parceria estratégica para o seu crescimento digital</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Contato</a>
-                    <a href="#portfolio" class="btn btn-secondary">Portfolio</a>
+                <h1 class="hero-title animate-fade-in">Conectando Ideias, Construindo o Sucesso.</h1>
+                <p class="hero-subtitle animate-fade-in-delay">Parceria estratégica para o seu crescimento digital</p>
+                <div class="hero-buttons animate-fade-in-delay-2">
+                    <a href="#contact" class="btn btn-primary btn-animated">
+                        <span class="btn-text">Contato</span>
+                        <div class="btn-icon">💬</div>
+                    </a>
+                    <a href="#portfolio" class="btn btn-secondary btn-animated">
+                        <span class="btn-text">Portfolio</span>
+                        <div class="btn-icon">📁</div>
+                    </a>
                 </div>
             </div>
         </div>
@@ -52,26 +59,31 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
-                    <h2 class="section-title">Daniel Silva</h2>
-                    <p class="section-description">
+                    <h2 class="section-title animate-on-scroll">Daniel Silva</h2>
+                    <p class="section-description animate-on-scroll">
                         Especialização em desenvolvimento de sistemas personalizados, 
                         oferecendo soluções tecnológicas inovadoras que transformam ideias em realidade digital.
                     </p>
                     <div class="about-features">
-                        <div class="feature">
-                            <div class="feature-icon">💡</div>
+                        <div class="feature animate-on-scroll">
+                            <div class="feature-icon animated-icon">💡</div>
                             <h3>Inovação</h3>
                             <p>Soluções criativas e modernas</p>
                         </div>
-                        <div class="feature">
-                            <div class="feature-icon">⚡</div>
+                        <div class="feature animate-on-scroll">
+                            <div class="feature-icon animated-icon">⚡</div>
                             <h3>Eficiência</h3>
                             <p>Desenvolvimento ágil e otimizado</p>
+                        </div>
+                        <div class="feature animate-on-scroll">
+                            <div class="feature-icon animated-icon">🎯</div>
+                            <h3>Precisão</h3>
+                            <p>Foco em resultados excepcionais</p>
                         </div>
                    
                     </div>
                 </div>
-                <div class="about-image">
+                <div class="about-image animate-on-scroll">
                     <img src="03.png" alt="Sua Visão, Nossa Solução">
                 </div>
             </div>
@@ -81,19 +93,19 @@
     <!-- Services Section -->
     <section id="services" class="services">
         <div class="container">
-            <h2 class="section-title">Nossos Serviços</h2>
+            <h2 class="section-title animate-on-scroll">Nossos Serviços</h2>
             <div class="services-grid">
-                <div class="service-card">
+                <div class="service-card animate-on-scroll">
                     <div class="service-image">
                         <img src="02.png" alt="Inovação que Transforma">
+                        <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <h3>Desenvolvimento de Sistemas</h3>
                         <p>Criamos sistemas personalizados que atendem às necessidades específicas do seu negócio, utilizando as mais modernas tecnologias do mercado.</p>
                         <ul>
                             <li>Sistemas Web</li>
-                        <li>Sistemas Android e IOS</li>
-
+                            <li>Sistemas Android e IOS</li>
                             <li>Aplicações Desktop</li>
                             <li>APIs e Integrações</li>
                             <li>Banco de Dados</li>
@@ -101,9 +113,10 @@
                     </div>
                 </div>
                 
-                <div class="service-card">
+                <div class="service-card animate-on-scroll">
                     <div class="service-image">
                         <img src="04.png" alt="Excelência em Cada Linha de Código">
+                        <div class="service-overlay"></div>
                     </div>
                     <div class="service-content">
                         <h3>Consultoria Tecnológica</h3>
@@ -113,10 +126,11 @@
                             <li>Arquitetura de Software</li>
                             <li>Otimização de Performance</li>
                             <li>Segurança da Informação</li>
-                            
                         </ul>
-                                                <button  onclick="abrirWhatsApp()" type="submit" class="btn btn-primary">Enviar Mensagem</button>
-
+                        <button onclick="abrirWhatsApp()" type="submit" class="btn btn-primary btn-animated btn-pulse">
+                            <span class="btn-text">Enviar Mensagem</span>
+                            <div class="btn-icon">📱</div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -259,8 +273,10 @@ Como alternativa, a vítima pode assinar em um papel em branco, e o operador PVD
 
                 <div class="contact-form">
                     <form class="form">
-
-                        <button  onclick="abrirWhatsApp()" type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+                        <button onclick="abrirWhatsApp()" type="submit" class="btn btn-primary btn-full btn-animated btn-pulse">
+                            <span class="btn-text">Enviar Mensagem</span>
+                            <div class="btn-icon">💬</div>
+                        </button>
                     </form>
                 </div>
             </div>
@@ -272,7 +288,7 @@ Como alternativa, a vítima pode assinar em um papel em branco, e o operador PVD
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <img src="daniel_silva_icon.png" alt="Daniel Silva" class="logo-icon">
+                    <img src="icon.png" alt="Daniel Silva" class="logo-icon">
                     <span class="logo-text">Daniel Silva</span>
                 </div>
                 <p class="footer-text">
@@ -280,7 +296,7 @@ Como alternativa, a vítima pode assinar em um papel em branco, e o operador PVD
                 </p>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Daniel Silva. Todos os direitos reservados.</p>
+                <p>&copy; <span id="current-year"></span> Daniel Silva. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
